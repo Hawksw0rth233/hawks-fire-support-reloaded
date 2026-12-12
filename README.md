@@ -1,60 +1,44 @@
 # SamSWAT's Fire Support Reloaded
 
-**v0.1.0 · SPT 4.1.6 · Client and server**
+**0.1.0 · SPT 4.1.6 · Original edition**
 
-Bring a rangefinder into a supported raid and open the gesture menu to request air support or a helicopter extraction. The radial menu shows how many requests you have left and when the next one becomes available.
-
-This is an unofficial SPT 4.1.6 port by **Hawks**, based on SamSWAT's original mod and Arys Reloaded 2.3.4.
-
-## Before you install
-
-- **SPT 4.1.6** with **UnityToolkit** installed. This build was compiled against UnityToolkit 2.0.2.
-- **[Arys Reloaded 2.3.4](https://github.com/ArysWasTaken/SamSWAT.FireSupport.ArysReloaded/releases/tag/v2.3.4)** for the five original asset bundles.
-- **[Fire Support Reloaded 0.1.0](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/releases/tag/v0.1.0)** for the updated client and server files.
-
-> **Compatibility** — Tactical Services Control and Fire Support share assets and item IDs. Choose one. This port uses the same plugin ID and folders as Arys Reloaded, so it replaces that version.
+This unofficial port by Hawks brings [SamSWAT’s Fire Support 2.1.0](https://github.com/SamSWAT911/FireSupport/releases/tag/v2.1.0) to SPT 4.1.6. It includes the original support wheel, radio messages and helicopter extraction. The client runs with SPT’s bundled dependencies.
 
 ## Installation
 
-1. Close the game and the SPT server.
-2. Extract the **0.1.0 ZIP** into the SPT folder containing `EscapeFromTarkov.exe`. Merge the `BepInEx` and `SPT_Runtime` folders.
-3. Open the **Arys 2.3.4** archive and copy only its `assets` folder into `BepInEx/plugins/SamSWAT.FireSupport.ArysReloaded/`. If you already have these five bundles there, skip this step. Keep the DLLs from 0.1.0.
+1. Close the game and server. If upgrading, move the old `SamSWAT.FireSupport.ArysReloaded` folders out of both `BepInEx/plugins` and `SPT_Runtime/user/mods`. Tactical Services Control conflicts with this mod.
+2. Extract the [0.1.0 original edition ZIP](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/releases/tag/v0.1.0-original) into the folder containing `EscapeFromTarkov.exe`.
+3. From [SamSWAT’s original 2.1.0 archive](https://github.com/SamSWAT911/FireSupport/releases/tag/v2.1.0), copy **only** the `SamSWAT.FireSupport/assets` folder into `BepInEx/plugins/SamSWAT.FireSupport/`. Keep the 4.1.6 DLL and server data from step 2.
 4. Start the server, then the game.
 
-Your client folder should look like this:
-
-```text
-SamSWAT.FireSupport.ArysReloaded/
-├── SamSWAT.FireSupport.ArysReloaded.Core.dll
-└── assets/content/
-    ├── ui/          (3 bundles)
-    └── vehicles/    (2 bundles)
-```
+The client should have three bundles under `assets/content/ui` and two under `assets/content/vehicles`. The original bundles reference `SamSWAT.FireSupport.dll`. Arys bundles use a different assembly and are incompatible.
 
 ## In raid
 
-Double-tap **Y** with the default key bindings to open the gesture menu. If the support wheel is missing, check that the plugin is enabled in **F12**, that you brought the rangefinder, and that the map supports air drops. The Ground Zero location with ID `sandbox` is explicitly enabled.
+On maps with airdrop points, bring the rangefinder and hold it to use the support wheel in the gesture menu. Double-tap **Y** with default controls. Open **F12** to adjust settings.
 
-| F12 setting | Default |
+| Setting | Default |
 | --- | ---: |
-| Air support requests per raid | 2 |
-| Helicopter extractions per raid | 1 |
+| Air support requests | 2 per raid |
+| Helicopter extractions | 1 per raid |
 | Shared cooldown | 5 minutes |
 | Helicopter wait time | 30 seconds |
 | Extraction time | 10 seconds |
 
-## Changelog
+## Changes
 
-**0.1.0** brings Arys Reloaded 2.3.4 to SPT 4.1.6, updates the gesture menu and input bindings, migrates server item registration to the 4.1 API, and prevents loading alongside Tactical Services Control.
+Rebased on SamSWAT 2.1.0. Updated client bindings and server item registration for SPT 4.1.6, removed the UnityToolkit requirement, and added an optional callback for trader integrations.
 
-## Credits and licensing
+## Credits and license
 
-- **SamSWAT** created [Fire Support](https://sp-mod.com/mod/586/fire-support), licensed under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/).
-- **Arys** maintained [Arys Reloaded](https://github.com/ArysWasTaken/SamSWAT.FireSupport.ArysReloaded/tree/49630158a67f53ad7b613a26bd280aa37fb68c17). The [repository license](https://github.com/ArysWasTaken/SamSWAT.FireSupport.ArysReloaded/blob/49630158a67f53ad7b613a26bd280aa37fb68c17/LICENSE) is CC BY-NC 4.0.
-- **Hawks** adapted the client, server and build for SPT 4.1.6. These changes are available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Credit the authors, identify changes and keep reuse noncommercial.
-- The upstream rotor effect credited [AiKodex](https://assetstore.unity.com/packages/tools/integration/simple-spin-blur-202273). This port replaces that script with a new implementation compatible with the existing prefab.
-- The original release credits **New World Interactive** for sounds, models and textures from *Insurgency: Sandstorm*. Third-party assets remain subject to their owners' terms and are excluded from this distribution.
+**SamSWAT** created [Fire Support](https://sp-mod.com/mod/586/fire-support). **Hawks** adapted the [original code](https://github.com/SamSWAT911/FireSupport/tree/424f6f17b10582e9f3caedd7e54a104c78d094dc) for SPT 4.1.6. The mod and port are available under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Credit the authors, identify modifications and keep reuse noncommercial.
 
-## Build from source
+SamSWAT credits New World Interactive for sounds, models and textures from *Insurgency: Sandstorm*. These third-party resources are excluded from the ZIP and retain their original rights. A replacement rotor effect takes the place of the upstream script credited to AiKodex. See [NOTICE](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/blob/v0.1.0-original/NOTICE.txt).
 
-Set the environment variable `SPT_ROOT` to the SPT 4.1.6 installation directory with UnityToolkit installed. Run `dotnet build -c Release` with the .NET 10 SDK. The client targets .NET Standard 2.1 and the server targets .NET 10. The five upstream bundles are needed at runtime only.
+## Developer notes
+
+Set `SPT_ROOT` to the SPT 4.1.6 folder. Build with the .NET 10 SDK using `dotnet build Client -c Release` and `dotnet build Server -c Release`.
+
+Client GUID is `team.aminus.fire-support-reloaded.client`. Server GUID is `team.aminus.fire-support-reloaded`.
+
+A trader plugin can register one `Func<ESupportType, bool>` with `SamSWAT.FireSupport.SupportMenu.TryRegister`. Keep the delegate instance for `Unregister`. A valid wheel click reaches the handler after the device check and before cooldown or charge checks. Return true to consume it and close the wheel, or false to fall through. A consumed click leaves the native counters untouched. The trader owns payment, limits and any follow-up UI. Schedule UI opening for the next frame. Exceptions are logged and consume the click to avoid duplicate processing.

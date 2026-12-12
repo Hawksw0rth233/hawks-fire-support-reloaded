@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>SamSWAT.FireSupport</AssemblyName>
+    <Version>0.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Comfort" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/Comfort.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AnimationModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AssetBundleModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(SPT_ROOT)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(SPT_ROOT)/BepInEx/core/0Harmony.dll" Private="false" />
+    <Reference Include="spt-reflection" HintPath="$(SPT_ROOT)/BepInEx/plugins/spt/spt-reflection.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(SPT_ROOT)/EscapeFromTarkov_Data/Managed/Sirenix.Serialization.dll" Private="false" />
+  </ItemGroup>
+</Project>
