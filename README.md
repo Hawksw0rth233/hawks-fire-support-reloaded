@@ -7,9 +7,8 @@ This unofficial port by Hawks brings [SamSWAT’s Fire Support 2.1.0](https://gi
 ## Installation
 
 1. Close the game and server. If upgrading, move the old `SamSWAT.FireSupport.ArysReloaded` folders out of both `BepInEx/plugins` and `SPT_Runtime/user/mods`. Tactical Services Control conflicts with this mod.
-2. Extract the [0.1.0 original edition ZIP](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/releases/tag/v0.1.0-original) into the folder containing `EscapeFromTarkov.exe`.
-3. From [SamSWAT’s original 2.1.0 archive](https://github.com/SamSWAT911/FireSupport/releases/tag/v2.1.0), copy **only** the `SamSWAT.FireSupport/assets` folder into `BepInEx/plugins/SamSWAT.FireSupport/`. Keep the 4.1.6 DLL and server data from step 2.
-4. Start the server, then the game.
+2. Extract the [0.1.0 installation archive](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/releases/tag/v0.1.0) ending in `-full.zip` into the folder containing `EscapeFromTarkov.exe`. It includes all five asset bundles.
+3. Start the server, then the game.
 
 The client should have three bundles under `assets/content/ui` and two under `assets/content/vehicles`. The original bundles reference `SamSWAT.FireSupport.dll`. Arys bundles use a different assembly and are incompatible.
 
@@ -33,7 +32,7 @@ Rebased on SamSWAT 2.1.0. Updated client bindings and server item registration f
 
 **SamSWAT** created [Fire Support](https://sp-mod.com/mod/586/fire-support). **Hawks** adapted the [original code](https://github.com/SamSWAT911/FireSupport/tree/424f6f17b10582e9f3caedd7e54a104c78d094dc) for SPT 4.1.6. The mod and port are available under [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Credit the authors, identify modifications and keep reuse noncommercial.
 
-SamSWAT credits New World Interactive for sounds, models and textures from *Insurgency: Sandstorm*. These third-party resources are excluded from the ZIP and retain their original rights. A replacement rotor effect takes the place of the upstream script credited to AiKodex. See [NOTICE](https://github.com/Hawksw0rth233/hawks-fire-support-reloaded/blob/v0.1.0-original/NOTICE.txt).
+SamSWAT credits New World Interactive for sounds, models and textures from *Insurgency: Sandstorm*. The full installation archive includes these resources. The source archives omit them. All third-party rights remain with their respective owners. A replacement rotor effect takes the place of the upstream script credited to AiKodex. See [NOTICE](NOTICE.txt).
 
 ## Developer notes
 

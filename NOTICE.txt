@@ -1,4 +1,4 @@
-SamSWAT's Fire Support Reloaded | SPT 4.1.6 | Original-based local build
+SamSWAT's Fire Support Reloaded | SPT 4.1.6 | Original edition
 Original Fire Support 2.1.0 by SamSWAT
 https://github.com/SamSWAT911/FireSupport/tree/424f6f17b10582e9f3caedd7e54a104c78d094dc
 https://sp-mod.com/mod/586/fire-support
@@ -6,4 +6,4 @@ Original mod and Hawks adaptation: Creative Commons Attribution-NonCommercial 3.
 https://creativecommons.org/licenses/by-nc/3.0/
 Hawks adapted the menu, client bindings, asset loading and server registration for SPT 4.1.6 and added an optional menu callback. This unofficial adaptation is supplied without warranties or endorsement. Retain attribution, identify changes and observe the noncommercial restriction.
 The upstream project credits AiKodex for Simple Spin Blur. This port supplies a replacement implementation.
-SamSWAT credits New World Interactive (Insurgency: Sandstorm) for sounds, models and textures. Third-party rights are reserved. No separate license is granted here for third-party content. The patch excludes the bundles. Use the assets directory of the original SamSWAT 2.1.0 release.
+SamSWAT credits New World Interactive (Insurgency: Sandstorm) for sounds, models and textures. Third-party rights are reserved. No separate license is granted here for third-party content. The full installation ZIP includes five asset bundles. The source archives omit them.
